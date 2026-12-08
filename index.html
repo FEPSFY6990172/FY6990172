@@ -168,7 +168,7 @@
 
    
    <p class="ex1" style="font-family: 'Tw Cen MT', sans-serif; font-size: 17px;">
-  <pre id="Early_Road_Bike_Designs_InText" style="font-family: 'Tw Cen MT', sans-serif; font-size: 17px;">
+  <pre id="Introduction_of_aerodynamic_Design_InText" style="font-family: 'Tw Cen MT', sans-serif; font-size: 17px;">
    As the popularity of competitive road cycling sport grew, engineers began exploring ways to
    reduce overall aerodynamic resistance.  Richard Bryne, known as one of the noble
    contributors, introduced one of the earliest aerodynamic bicycles, the Scepter as shown in figure 2, featuring a
@@ -455,8 +455,12 @@
     // Calculate word count for each section and accumulate the total
     const IntroCount = displayWordCount("Introduction_InText");
     const ERBDCount = displayWordCount("Early_Road_Bike_Designs_InText");
+    const IOADCount = displayWordCount("Introduction_of_aerodynamic_Design_InText");
+    const MAIRBCount = displayWordCount("Modern_Advancements_in road_bike_aerodynamics_InText");
+    const CCount = displayWordCount("Conclusion_InText");
+   
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroCount + ERBDCount;
+    const totalWordCount = IntroCount + ERBDCount + IOADCount + MAIRBCount + CCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
