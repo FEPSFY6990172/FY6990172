@@ -453,10 +453,10 @@
   // Function to calculate and display total word count from selected sections
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
-    const AbstractCount = displayWordCount("Abstract_InText");
-    const AnalysisCount = displayWordCount("Analysis_and_discussion");
+    const IntroCount = displayWordCount("Introduction_InText");
+    const ERBDCount = displayWordCount("Early_Road_Bike_Designs_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = AbstractCount + AnalysisCount;
+    const totalWordCount = IntroCount + ERBDCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
