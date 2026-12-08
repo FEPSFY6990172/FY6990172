@@ -182,10 +182,11 @@
    This theory can be proven by the relationship of drag force, F and frontal area, A in the drag
    equation, aerodynamic drag force is proportional to the square of the airflow velocity and area as shown 
    in figure 3.
+   </pre>
+  </p>
    
    
-
-   <figure>
+<figure>
     <img src="Scepter Aerodynamic Bike.jpg"
          alt="Introduction of aerodynamic Design"
          style="width: 500px; height: auto;">
@@ -207,7 +208,8 @@
     </figcaption>
 </figure>
    
-    
+   <p class="ex1" style="font-family: 'Tw Cen MT', sans-serif; font-size: 17px;">
+  <pre id="Introduction_of_aerodynamic_Design_2_InText" style="font-family: 'Tw Cen MT', sans-serif; font-size: 17px;">
    Although frame geometry was a vital aspect, further aerodynamic approaches were achieved through
    modifications in the shape and profile of the frame tubes. In the early 1970s, The Maier-Moussa
    bicycle was introduced which incorporated an oval–shaped frame tube. Unlike the circular tubes,
@@ -478,10 +480,12 @@
     const MAIRBCount = displayWordCount("Modern_Advancements_in road_bike_aerodynamics_InText");
     const CCount = displayWordCount("Conclusion_InText");
     const DCount = displayWordCount("Development_of_Carbon_Fibre_Technology_InText");
+    const IOAD2Count = displayWordCount("Introduction_of_aerodynamic_Design_2_InText");
+   
    
    
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroCount + ERBDCount + IOADCount + MAIRBCount + CCount + DCount;
+    const totalWordCount = IntroCount + ERBDCount + IOADCount + MAIRBCount + CCount + DCount + IOAD2Count;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
