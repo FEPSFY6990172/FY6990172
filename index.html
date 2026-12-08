@@ -479,9 +479,11 @@
     const IOADCount = displayWordCount("Introduction_of_aerodynamic_Design_InText");
     const MAIRBCount = displayWordCount("Modern_Advancements_in road_bike_aerodynamics_InText");
     const CCount = displayWordCount("Conclusion_InText");
+    const DCount = displayWordCount("Development_of_Carbon_Fibre_Technology_InText");
+   
    
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroCount + ERBDCount + IOADCount + MAIRBCount + CCount;
+    const totalWordCount = IntroCount + ERBDCount + IOADCount + MAIRBCount + CCount + DCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
